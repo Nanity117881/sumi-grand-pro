@@ -1,0 +1,81 @@
+Built-in piano · Studio
+Salamander Grand Piano V3+20161209
+Author: Alexander Holm
+CC BY 3.0 Unported
+https://creativecommons.org/licenses/by/3.0/
+https://freepats.zenvoid.org/Piano/acoustic-grand-piano.html
+We selected 120 samples from the original 48 kHz, 24-bit recordings, trimmed them, applied end fades and repackaged them. These processed piano samples remain available under CC BY 3.0. The app terms do not restrict reuse of these samples.
+
+Reverb
+Hall / Studio / Chamber / Velvet / Chapel
+Synthetic stereo impulse responses created for Sumi Grand. No third-party IRs or recordings of actual venues were used.
+
+External instruments (separate files, not bundled)
+Salamander.sumi repackages the 480 original attack samples of the instrument above.
+Steinway.sumi uses recordings by Lawrence Fritts, University of Iowa Electronic Music Studios. Changes include trimming silence, level and fade adjustments, and format conversion.
+https://theremin.music.uiowa.edu/MIS.html
+https://theremin.music.uiowa.edu/MISpiano.html
+Instrument names identify the recorded instruments. The authors and manufacturers do not endorse this product.
+
+Software
+Oboe 1.11.2 — The Android Open Source Project, Apache License 2.0
+https://github.com/google/oboe
+LLVM libc++ — Apache License 2.0 with LLVM Exceptions
+Tap Full licenses below to read the complete license texts.
+ 
+FLAC import: dr_flac by David Reid (MIT No Attribution)
+===============================================================================
+Copyright 2023 David Reid
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of
+this software and associated documentation files (the "Software"), to deal in
+the Software without restriction, including without limitation the rights to
+use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies
+of the Software, and to permit persons to whom the Software is furnished to do
+so.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+ 
+WAV import: dr_wav by David Reid (MIT No Attribution)
+===============================================================================
+Copyright 2023 David Reid
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of
+this software and associated documentation files (the "Software"), to deal in
+the Software without restriction, including without limitation the rights to
+use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies
+of the Software, and to permit persons to whom the Software is furnished to do
+so.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Ogg Vorbis import: stb_vorbis
+ALTERNATIVE A - MIT License
+Copyright (c) 2017 Sean Barrett
+Permission is hereby granted, free of charge, to any person obtaining a copy of
+this software and associated documentation files (the "Software"), to deal in
+the Software without restriction, including without limitation the rights to
+use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies
+of the Software, and to permit persons to whom the Software is furnished to do
+so, subject to the following conditions:
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
